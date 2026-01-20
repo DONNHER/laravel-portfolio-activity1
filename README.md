@@ -1,8 +1,8 @@
 # My Laravel Portfolio
 ## Student Information
-- **Name:** [Dionher Love B. Cuarteros]
+- **Name:** Dionher Love B. Cuarteros
 - **Course:** Bachelor of Science in Information Technology
-- **University:** [Central Mindanao University]
+- **University:** Central Mindanao University
 ## Project Description
 This is my first Laravel application created for Activity 1. It's a personal
 portfolio website that demonstrates my understanding of Laravel fundamentals
